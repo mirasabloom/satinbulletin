@@ -37,16 +37,34 @@ void midpoint_value() {
     (void)mid;
 }
 
+void count_vowels() {
+    std::string text = "prism bridge";
+    int vowels = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        char ch = text[i];
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
+    }
+    (void)vowels;
+}
+
+void is_even() {
+    int n = 256;
+    bool even = (n % 2 == 0);
+    (void)even;
+}
+
 extern "C" int mellow_fjord();
-extern "C" void calm_spruce();
-extern "C" void clever_hollow();
+extern "C" void quiet_ripple();
+extern "C" void subtle_marble();
 
 int main() {
     factorial_sum();
     text_contains();
     char_frequency();
     midpoint_value();
-    calm_spruce();
-    clever_hollow();
+    count_vowels();
+    is_even();
+    quiet_ripple();
+    subtle_marble();
     return mellow_fjord();
 }
